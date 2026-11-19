@@ -4,7 +4,6 @@
 <h1 align="center">Hi 👋, I'm Kaustubha Ram</h1>
 <h3 align="center">A passionate data scientist/analyst and machine learning enthusiast from India</h3>
 # 💫 About Me:
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
 - 🔭 I’m currently working on **Sales Prediction**
 
@@ -102,7 +101,9 @@
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=KaustubhaRam&theme=dark"><br/>
 </div>
 ## 🏆 GitHub Trophies
-<img src="https://github-profile-trophy.vercel.app/?username=KaustubhaRam&theme=radical&no-frame=false&no-bg=true&margin-w=4"/>
+[![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)<br/>
+<img src="https://github-profile-trophy-fork-two.vercel.app/?username=KaustubhaRam"/>
+
 </div>
 ### ✍️ Random Dev Quote
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical">
