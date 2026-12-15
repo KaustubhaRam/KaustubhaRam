@@ -2,12 +2,12 @@
     <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&random=false&width=600&lines=Welcome+to+my+profile" alt="Typing SVG" /></a>
 </div>
 <h1 align="center">Hi 👋, I'm Kaustubha Ram</h1>
-<h3 align="center">A passionate data scientist/analyst and machine learning enthusiast from India</h3>
+<h3 align="center">A passionate software developer, data scientist/analyst and machine learning enthusiast from India</h3>
 # 💫 About Me:
 
 - 🔭 I’m currently working on **Sales Prediction**
 
-- 🌱 I’m currently learning **App Dev using Java and Flask programming and also TensorFlow**
+- 🌱 I’m currently learning **OpenCV**
 
 - 💬 Ask me about **python**
 
